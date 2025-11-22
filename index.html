@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Orange Cat Chase</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="game-container">
+        <div id="ui-layer">
+            <div id="score-board">Mice Caught: <span id="score">0</span> / <span id="total-mice">0</span></div>
+            <div id="start-screen" class="screen active">
+                <h1>Orange Cat Chase</h1>
+                <p>Catch all the mice!</p>
+                <div class="difficulty-selector">
+                    <button class="diff-btn" data-diff="easy">Easy</button>
+                    <button class="diff-btn active" data-diff="medium">Medium</button>
+                    <button class="diff-btn" data-diff="hard">Hard</button>
+                </div>
+                <button id="start-btn">Start Game</button>
+            </div>
+            <div id="game-over-screen" class="screen hidden">
+                <h1 id="game-over-title">Game Over</h1>
+                <p id="game-over-message"></p>
+                <div class="difficulty-selector">
+                    <button class="diff-btn" data-diff="easy">Easy</button>
+                    <button class="diff-btn active" data-diff="medium">Medium</button>
+                    <button class="diff-btn" data-diff="hard">Hard</button>
+                </div>
+                <button id="restart-btn">Play Again</button>
+            </div>
+        </div>
+        <canvas id="game-canvas"></canvas>
+    </div>
+    <script src="game.js" type="module"></script>
+</body>
+
+</html>
